@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/engine/
+.vercel/
+.env*
+playwright-report/
+test-results/
+dist-pages/
